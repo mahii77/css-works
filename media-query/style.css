@@ -1,0 +1,22 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+h3 {
+    display: none;
+}
+
+
+@media (max-width:500px) {
+    h1 {
+        display: none;
+    }
+
+    h3 {
+        display: block;
+        color: red;
+    }
+
+
+}

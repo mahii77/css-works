@@ -1,0 +1,21 @@
+.heading{
+    text-align: center;
+    color: greenyellow;
+    background-color: pink;
+}
+.heading2{
+    text-align: Left;
+    color: greenyellow;
+    background-color:palevioletred;
+}
+.heading3{
+    text-align: Left;
+    color: greenyellow;
+    background-color: palevioletred;
+}
+.bgcolor1{
+    background-color: grey;
+}
+.bgcolor2{
+    background-color: violet;
+}

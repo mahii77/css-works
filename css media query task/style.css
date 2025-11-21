@@ -1,0 +1,39 @@
+.container{
+    min-height: 50%;
+    max-width: 75%;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.items{
+
+    margin: 60px;
+    height: 300px;
+    width: 30%;
+    background-color: white;
+}
+
+.items{
+    img{
+        height: 300px;
+        width: 100%;
+        
+    }
+}
+
+@media(max-width:500px){
+    .container{
+       
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+     
+
+    }
+
+    .items{
+        width: 75%;
+    }
+}
+    

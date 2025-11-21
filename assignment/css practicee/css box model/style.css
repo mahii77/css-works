@@ -1,0 +1,17 @@
+.top{
+    height: 100px;
+    width: 300px;
+    background-color: lightblue;
+    border: 3px solid black;
+    margin-left: 40%;
+    margin-top: 30px;
+}
+
+.footer{
+    height: 100px;
+    width: 300px;
+    background-color: lightblue;
+    border: 3px solid black;
+    margin-left: 40%;
+    margin-top: 300px;
+}

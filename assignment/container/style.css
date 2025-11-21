@@ -1,0 +1,35 @@
+.container{
+    background-color: brown;
+    width: 2000px; height: 300px;
+    border: yellow 10px thin;
+    border-radius: 5px;
+}
+
+.one{
+    background-color: darkgreen;
+    width: 90%; height: 10%;
+    text-align: right;
+    border: yellow 10px thin;
+    border-radius: 10px;
+}
+.two{
+    background-color: blueviolet;
+    width: 70%; height: 10%;
+    text-align: center;
+    border: yellow 10px thin;
+    border-radius: 5px;
+}
+.three{
+
+    background-color: violet;
+    width: 50%; height: 10%;
+    text-align: left;
+    border: yellow 10px thin;
+    border-radius: 5px;
+}
+.CONTAINER{
+    background-color: purple;
+    width: 2000px; height: 300px;
+    border: yellow 100px; solid;
+    border-radius: 5px;
+}

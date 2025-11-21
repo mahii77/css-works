@@ -1,0 +1,36 @@
+.card{
+    width: 200px;
+    min-height: 200px;
+    border: 8px solid lightskyblue;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+    margin-top: 5px;
+    padding: 20px;
+    box-shadow: 5px 5px 5px darkblue;
+
+}
+
+.card-image{
+height: 200px;
+width: 100%;
+border-radius: 50% 50% 50% 50% / 60% 54% 46% 40% ;
+
+}
+
+.heading{
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 5px 5px 5px darkorchid;
+}
+.items{
+    width: 125px;
+    height: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.student-details{
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 20px 20px 20px blue;
+}

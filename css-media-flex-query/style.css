@@ -1,0 +1,32 @@
+.flex-container{
+    width: 75%;
+    background-color: yellow;
+    min-height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10%;
+    margin-left: 10%;
+}
+
+.flex-items{
+    width: 30%;
+    height: 200px;
+    background-color: violet;
+    border: 1px solid white;
+    
+}
+
+@media (max-width:500px) {
+    
+    .flex-container{
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        
+    }
+    
+    .flex-items{
+        width: 75%;
+        gap: 20px;
+    }
+}

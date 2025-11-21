@@ -1,0 +1,12 @@
+.container{
+    background-color: green;
+    height:370px; width: 700px;
+    border: black 20px solid;
+    text-align: center;
+
+}
+.child1{
+    background-color: violet;
+    height: 370px; width: 700px;
+    border: yellow 10px solid;
+}

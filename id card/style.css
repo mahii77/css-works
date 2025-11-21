@@ -1,0 +1,33 @@
+.parent{
+    min-height: 400px;
+    width: 300px;
+    border: 5px solid lightskyblue;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px darkblue;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    background-color: lightseagreen;
+    
+}
+
+
+.image{
+    height: 100px;
+    width: 200px;
+    
+    border-radius: 46% 54% 51% 49% / 46% 48% 52% 54%  ;
+        
+
+}
+
+.items{
+    text-align: left;
+
+}
+.student-details{
+    text-align: center;
+    text-decoration: underline;
+    
+}
